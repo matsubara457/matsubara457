@@ -1,53 +1,84 @@
 <picture><img src="assets/hero.svg" width="100%" alt="「めんどくさい。」の文字がくずれて寝そべり、空いた場所に「だから、作る。」と出る"></picture>
 
-**Bara**です。[ナハトX](https://nahato-x.com/)のエンジニアです。日々の「めんどくさい」を、AIで片づけるのが好きです。
+**Bara**です。[ナハトX](https://nahato-x.com/)のエンジニアです。毎日の「めんどくさい」や「つまらない」を、AIと一緒に、道具を作って片づけています。
+
+どんなものを作って、どう働く人なのか。Qiitaの記事から、図で紹介します。
 
 <br>
 
-<a href="https://qiita.com/toarusyakaijin/items/017223fe0e731e2d642d"><picture><source media="(prefers-color-scheme: light)" srcset="assets/rpg-light.svg"><img src="assets/rpg-dark.svg" width="100%" alt="ブラウザの新規タブが、無機質すぎる。RPGの世界に、した。353いいね"></picture></a>
+## 1. つまらない画面を、作り替える
 
-<a href="https://qiita.com/toarusyakaijin/items/3ab5caa68a8a33f5ec73"><picture><source media="(prefers-color-scheme: light)" srcset="assets/llm-light.svg"><img src="assets/llm-dark.svg" width="100%" alt="無料のAIに、道具を100回使わせた。成功は87回。中身はカオス。99いいね"></picture></a>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/1-rpg-light.svg"><img src="assets/1-rpg-dark.svg" width="100%" alt="検索窓だけの新規タブを、技術ニュース、カレンダー、ブックマーク、隠しコマンドが並ぶRPG風の画面に作り替えた"></picture>
 
-<a href="https://qiita.com/toarusyakaijin/items/555e62fd07b996d1f49a"><picture><source media="(prefers-color-scheme: light)" srcset="assets/wrapped-light.svg"><img src="assets/wrapped-dark.svg" width="100%" alt="定例の発表中、みんなの目が死んでいる。スライドを捨てて、ライブにした。26いいね"></picture></a>
+ブラウザを開くたびに、気分が上がるようにしたくて作りました。一番読まれている記事です。
 
-<a href="https://qiita.com/toarusyakaijin/items/ac75b9c18feb073bfcb4"><picture><source media="(prefers-color-scheme: light)" srcset="assets/heal-light.svg"><img src="assets/heal-dark.svg" width="100%" alt="サイトが変わると、データが取れなくなる。5つ中4つ、自力で直った。25いいね"></picture></a>
-
-<sub>Qiitaでよく読まれている4本です。画像を押すと記事が開きます。（いいね数は2026年12月時点）</sub>
-
-地味なほうの「めんどくさい」も、だいたい片づけました。会議のあとの手作業15分は[Enterキー1回に](https://qiita.com/toarusyakaijin/items/080a60887df4520f6356)、4か所に書く日報は[15分から2分に](https://qiita.com/toarusyakaijin/items/08191883db601b89b2c5)、誰も読まないマニュアルは[アプリの中に](https://qiita.com/toarusyakaijin/items/fbac8eaa26e222f3d6c7)。
+**353いいね**　[ドラクエ5風の新規タブを作った話](https://qiita.com/toarusyakaijin/items/017223fe0e731e2d642d)
 
 <br>
 
-## ただし、気になると止まらない
+## 2. 退屈な時間を、楽しくする
 
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/counts-light.svg"><img src="assets/counts-dark.svg" width="100%" alt="400回、さっきの100回が気になって追試した。「必ず使え」と命じたら逆に下がった。20回、4つの言語で同じアプリを書かせた。1回だけビルドでコケた。11回、自分で作ったサーバーを攻撃した。1回突破、騙されたのは人間。"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/4-live-light.svg"><img src="assets/4-live-dark.svg" width="100%" alt="いつものスライドでは聞く人の目が死んでいたので、音楽が流れ、ポケモンが鳴き、紙吹雪が舞い、数字が動く発表アプリを作った"></picture>
 
-[400回の記録](https://qiita.com/toarusyakaijin/items/c99404baab4010020815)　[20回の記録](https://qiita.com/toarusyakaijin/items/9bc6f25024baac8ab18b)（[コード](https://github.com/matsubara457/ai-coding-agent-benchmark)）　[11回の記録](https://qiita.com/toarusyakaijin/items/e77bf9120121d1a9dfa4)（[コード](https://github.com/matsubara457/cafe-aura-mcp)）
+内容はちゃんとしているのに、聞く側の目が死んでいる。それなら伝え方を変えよう、と作りました。
 
-記事に「認証は必須」と書いたあと、自分では検証していないことに気づいて、自分のサーバーを攻撃しました。「MCPはもういらない」と書いた直後には、もっと手前の前提を確かめていなかったと気づいて、100回測り、続けて400回測りました。だいたい、いつもこうです。
-
-<br>
-
-## 一緒に働くとしたら
-
-**何を作るかを決めるのが自分の仕事で、作るのはAIに任せます。** 設計と仕様は、手放しません。
-
-**AIには提案までしかさせません。** 最後に決めるのは、決まったとおりに動くコードと、人間です。
-
-**便利に作って、ちゃんと壊して、しっかり守ります。** 使うのがエンジニアとは限らないので。
+**26いいね**　[スライドをやめた話](https://qiita.com/toarusyakaijin/items/555e62fd07b996d1f49a)
 
 <br>
 
-## ここまで
+## 3. AIを、本当に任せられるか確かめる
 
-プログラミングスクールから、Androidアプリの開発へ。USEN Fintechで決済アプリを作り、ナハトのIT企画推進部でAGチームの副部長を務めました。いまはナハトXで、広告領域のDXとシステム開発、企業のDX・AIコンサルに携わっています。
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/2-ask-light.svg"><img src="assets/2-ask-dark.svg" width="100%" alt="AIは今日の天気を知らない。想像で答えるとはずれるので、天気係に聞く必要がある。無料の小さなAIは、ちゃんとそれを選べるのか"></picture>
 
-よく使うのは TypeScript、Next.js、Hono、Cloudflare Workers、Cloud Run、Google Apps Script、そして Claude Code です。
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/3-result-light.svg"><img src="assets/3-result-dark.svg" width="100%" alt="100回のうち87回は選べた。13回は聞かずに自分で答えた。選べた回にも、東京が中国語になるなどの間違いがあった。動いたように見えても、中身まで確かめる"></picture>
+
+<sub>オレンジの位置はイメージです。</sub>
+
+**99いいね**　[無料のAIに100回試した話](https://qiita.com/toarusyakaijin/items/3ab5caa68a8a33f5ec73)
 
 <br>
 
-<picture><img src="assets/end.svg" width="100%" alt="趣味は、ポイ活とクレジットカード。それは、めんどくさくないらしい。"></picture>
+## 4. どこで壊れるかを、先に調べる
+
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/5-heal-light.svg"><img src="assets/5-heal-dark.svg" width="100%" alt="サイトの模様替えで、名札で探す道具は5つ中0。特徴で覚えるScraplingは5つ中4つ正解し、値段だけレビュー数と取り違えた。だから最後に値段らしいかを確認する"></picture>
+
+「名札」は、ページの部品についている名前のことです。模様替えで名前が変わると、名前だけを頼りにした道具は探せなくなります。
+
+**25いいね**　[自動で直るスクレイピングを試した話](https://qiita.com/toarusyakaijin/items/ac75b9c18feb073bfcb4)
+
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/6-trick-light.svg"><img src="assets/6-trick-dark.svg" width="100%" alt="予約メモにうその伝言を書いておくと、AIが取り消しましょうかと確認し、店員がはいと答えて予約が消えた。はいと言ってしまったのは人間だった"></picture>
+
+攻撃したのは、実験用に自分で作った架空のカフェです。
+
+[自分のAIを11回攻撃した話](https://qiita.com/toarusyakaijin/items/e77bf9120121d1a9dfa4)　[実験のコード](https://github.com/matsubara457/cafe-aura-mcp)
+
+<br>
+
+## 5. それで、どう働く人なのか
+
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/7-roles-light.svg"><img src="assets/7-roles-dark.svg" width="100%" alt="仕事の分け方。人は何を作るか決める。AIは作り、提案する。プログラムは中身を確認し、おかしければ止める"></picture>
+
+3と4で見たとおり、AIは間違えることがあり、人もうっかり「はい」と言ってしまいます。だから、どれか1つに任せきりにしません。
+
+<br>
+
+## これまでと、いま
+
+| | |
+|:--|:--|
+| はじまり | プログラミングスクールから、Androidアプリの開発へ |
+| USEN Fintech | 決済モバイルアプリの開発 |
+| ナハト | IT企画推進部 AGチーム 副部長 |
+| **ナハトX（いま）** | 広告の仕事を助けるシステムの開発と、企業のDX・AI活用のコンサルティング |
+
+よく使う道具：TypeScript、Next.js、Hono、Cloudflare Workers、Cloud Run、Google Apps Script、Claude Code
+
+<br>
+
+<picture><img src="assets/end.svg" width="100%" alt="趣味は、ポイ活とクレジットカード。めんどくさいのに、なぜか好きです。"></picture>
 
 あなたの「めんどくさい」も、聞かせてください。
 
-[仕事の相談をする（ナハトX）](https://nahato-x.com/#contact)　[記事を読む（Qiita）](https://qiita.com/toarusyakaijin)
+[仕事の相談をする（ナハトX）](https://nahato-x.com/#contact)　[ほかの記事を読む（Qiita）](https://qiita.com/toarusyakaijin)
+
+<sub>いいね数は2026年12月時点です。</sub>
