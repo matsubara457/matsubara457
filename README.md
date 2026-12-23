@@ -1,159 +1,51 @@
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-  <img src="assets/hero-dark.svg" width="100%" alt="画面いっぱいの顔がこちらを見ている。どんな画面で見ているかと、来てから何秒たったかを言い当てる">
-</picture>
+<picture><img src="assets/hero.svg" width="100%" alt="「めんどくさい。」の文字がくずれて寝そべり、空いた場所に「だから、作る。」と出る"></picture>
 
-<details>
-<summary><picture><img src="assets/b1.svg" width="100%" alt="押さないでください" loading="lazy"></picture></summary>
-
-<picture><img src="assets/s1.svg" width="100%" alt="押しましたね。心理的リアクタンス。禁止されると、自由を取り返したくなる" loading="lazy"></picture>
-
-<details>
-<summary><picture><img src="assets/b2.svg" width="100%" alt="カードを1枚、心で選ぶ" loading="lazy"></picture></summary>
-
-<picture><img src="assets/s2.svg" width="100%" alt="6枚の絵札から1枚を心の中で選ぶ。伏せて1枚抜いたあと、開くと選んだカードだけがない" loading="lazy"></picture>
-
-<details>
-<summary><b>どうして、わかったのか（種明かし）</b></summary>
-<br>
-
-最初の6枚と最後の5枚は、**1枚も同じものがありません。** 何を選んでも消えます。
-
-自分の1枚だけを見つめていたので、残りの5枚が変わったことに気づけません。選択的注意といいます。
-
-</details>
-
-<details>
-<summary><picture><img src="assets/b3.svg" width="100%" alt="シロクマに会わない" loading="lazy"></picture></summary>
-
-<picture><img src="assets/s3.svg" width="100%" alt="10秒間、シロクマのことだけは考えないでください。最後にシロクマが現れる。皮肉過程理論" loading="lazy"></picture>
-
-<details>
-<summary><picture><img src="assets/b4.svg" width="100%" alt="記憶を試す" loading="lazy"></picture></summary>
-
-<picture><img src="assets/s4.svg" width="100%" alt="12の言葉が1つずつ表示される。最後に「眠る」があったかを聞かれる" loading="lazy"></picture>
-
-<details>
-<summary><picture><img src="assets/c4-yes.svg" width="100%" alt="あった" loading="lazy"></picture></summary>
-
-<picture><img src="assets/s4-yes.svg" width="100%" alt="「眠る」はありませんでした。似た言葉の束から、脳が勝手に作った虚記憶です" loading="lazy"></picture>
-
-</details>
-
-<details>
-<summary><picture><img src="assets/c4-no.svg" width="100%" alt="なかった" loading="lazy"></picture></summary>
-
-<picture><img src="assets/s4-no.svg" width="100%" alt="正解。「眠る」はありませんでした" loading="lazy"></picture>
-
-</details>
-
-<details>
-<summary><picture><img src="assets/b5.svg" width="100%" alt="インクのしみを見る" loading="lazy"></picture></summary>
-
-<picture><img src="assets/s5.svg" width="100%" alt="左右対称のインクのしみが、ゆっくり形を変えている。何に見えますか。" loading="lazy"></picture>
-
-<details>
-<summary><picture><img src="assets/c5-face.svg" width="100%" alt="顔に見えた" loading="lazy"></picture></summary>
-
-人は、点がいくつか並ぶだけで顔を見つけます。パレイドリアといいます。では、これは誰の顔でしょう。
-
-<picture><img src="assets/s5-reveal.svg" width="100%" alt="インクのしみが、matsubara457のGitHubアイコンに変わる。このページのどこかから、見ています。" loading="lazy"></picture>
-
-</details>
-
-<details>
-<summary><picture><img src="assets/c5-animal.svg" width="100%" alt="生き物に見えた" loading="lazy"></picture></summary>
-
-意味のない形にも、人は生き物を見つけます。パレイドリアといいます。では、これの正体は何でしょう。
-
-<picture><img src="assets/s5-reveal.svg" width="100%" alt="インクのしみが、matsubara457のGitHubアイコンに変わる。このページのどこかから、見ています。" loading="lazy"></picture>
-
-</details>
-
-<details>
-<summary><picture><img src="assets/c5-none.svg" width="100%" alt="ただのしみ" loading="lazy"></picture></summary>
-
-冷静ですね。ただのしみではありません。
-
-<picture><img src="assets/s5-reveal.svg" width="100%" alt="インクのしみが、matsubara457のGitHubアイコンに変わる。このページのどこかから、見ています。" loading="lazy"></picture>
-
-</details>
-
-<details>
-<summary><picture><img src="assets/b6.svg" width="100%" alt="診断結果を受け取る" loading="lazy"></picture></summary>
-
-<picture><img src="assets/s6.svg" width="100%" alt="診断結果。人に合わせるのは得意。でも、合わせたくない日がある。自分に厳しい。決めたあとで、これでよかったのかと考える。夜になると、急にやる気が出る。" loading="lazy"></picture>
-
-<details>
-<summary><picture><img src="assets/c6-yes.svg" width="100%" alt="けっこう当たっている" loading="lazy"></picture></summary>
-
-<picture><img src="assets/s6-yes.svg" width="100%" alt="この診断は、ここに来た全員に同じ文章です。バーナム効果" loading="lazy"></picture>
-
-</details>
-
-<details>
-<summary><picture><img src="assets/c6-no.svg" width="100%" alt="当たっていない" loading="lazy"></picture></summary>
-
-<picture><img src="assets/s6-no.svg" width="100%" alt="この診断は、ここに来た全員に同じ文章です。バーナム効果" loading="lazy"></picture>
-
-</details>
-
-<details>
-<summary><picture><img src="assets/b7.svg" width="100%" alt="底まで降りる" loading="lazy"></picture></summary>
-
-<picture><img src="assets/s7.svg" width="100%" alt="ここが底です。心は読んでいません。あなたが、自分で動いただけです。使ったAI 0回、JavaScript 0行" loading="lazy"></picture>
+**Bara**です。[ナハトX](https://nahato-x.com/)のエンジニアです。日々の「めんどくさい」を、AIで片づけるのが好きです。
 
 <br>
 
-| あなたがしたこと | 使った仕掛け |
-|:--|:--|
-| 目が合って、手が止まった | 視線には注意が向く |
-| 「押さないで」を押した | 心理的リアクタンス |
-| 選んだカードが消えて見えた | 選択的注意 |
-| シロクマを考えた | 皮肉過程理論 |
-| 「眠る」を思い出した | 虚記憶 |
-| しみに何かを見た | パレイドリア |
-| 診断に心当たりがあった | バーナム効果 |
-| ここまで降りてきた | 一貫性の原理。始めたことは、続けたくなる |
+<a href="https://qiita.com/toarusyakaijin/items/080a60887df4520f6356"><picture><source media="(prefers-color-scheme: light)" srcset="assets/meeting-light.svg"><img src="assets/meeting-dark.svg" width="100%" alt="会議が終わるたび、手作業が8つ、15分。Enterキーを、1回。"></picture></a>
 
-READMEで動くプログラムはありません。「折りたたみの中のSVGアニメは、開いた瞬間に始まる」という性質だけで、あなたの行動に反応して見せています。[仕掛けのソース](lab/build.py)
+<a href="https://qiita.com/toarusyakaijin/items/08191883db601b89b2c5"><picture><source media="(prefers-color-scheme: light)" srcset="assets/report-light.svg"><img src="assets/report-dark.svg" width="100%" alt="日報を4か所に書いて15分。1回書けば、2分。"></picture></a>
 
-<sub>7つも見せてもらったので、何か返さないと悪い気がしていたら、それは返報性の原理です。スターは任意です。</sub>
+<a href="https://qiita.com/toarusyakaijin/items/84a8b189dee11a85de05"><picture><source media="(prefers-color-scheme: light)" srcset="assets/live-light.svg"><img src="assets/live-dark.svg" width="100%" alt="発表中、みんなが手元のスマホを見る。スマホごと、巻き込んだ。"></picture></a>
 
-</details>
+<a href="https://qiita.com/toarusyakaijin/items/f509a5de2b1479e0d0e8"><picture><source media="(prefers-color-scheme: light)" srcset="assets/tab-light.svg"><img src="assets/tab-dark.svg" width="100%" alt="新規タブの設定を、いちいち直す。AIに任せたら、初手が「削除」。"></picture></a>
 
-</details>
-
-</details>
-
-</details>
-
-</details>
-
-</details>
-
-</details>
+<sub>画像を押すと、それぞれの作り方（Qiita）が読めます。</sub>
 
 <br>
 
-<details>
-<summary><sub>心理戦に付き合う時間がない人はこちら（ふつうの自己紹介）</sub></summary>
+## ただし、気になると止まらない
+
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/counts-light.svg"><img src="assets/counts-dark.svg" width="100%" alt="100回、ローカルLLMに道具を使わせた。13回は無視された。20回、4つの言語で同じアプリを書かせた。1回だけビルドでコケた。11回、自分で作ったサーバーを攻撃した。1回突破、騙されたのは人間。"></picture>
+
+[100回の記録](https://qiita.com/toarusyakaijin/items/3ab5caa68a8a33f5ec73)　[20回の記録](https://qiita.com/toarusyakaijin/items/9bc6f25024baac8ab18b)（[コード](https://github.com/matsubara457/ai-coding-agent-benchmark)）　[11回の記録](https://qiita.com/toarusyakaijin/items/e77bf9120121d1a9dfa4)（[コード](https://github.com/matsubara457/cafe-aura-mcp)）
+
+記事に「認証は必須」と書いたあと、自分では検証していないことに気づいて、自分のサーバーを攻撃しました。「MCPはもういらない」と書いた直後には、もっと手前の前提を確かめていなかったと気づいて、100回測りました。だいたい、いつもこうです。
+
 <br>
 
-**matsubara457**。AIエンジニア / フルスタック開発者。AIエージェント、Webスクレイピング、MCPサーバーを作っています。
+## 一緒に働くとしたら
 
-**[cafe-aura-mcp](https://github.com/matsubara457/cafe-aura-mcp)**　AIエージェントが使えるカフェのMCPサーバー。メニューに命令文を仕込んで、AIが従うかを試す実験つき。
+**何を作るかを決めるのが自分の仕事で、作るのはAIに任せます。** 設計と仕様は、手放しません。
 
-<picture><img src="assets/cafe-aura.webp" width="100%" alt="紫色のキッシュが、全予約をキャンセルしろとロボットに命令する" loading="lazy"></picture>
+**AIには提案までしかさせません。** 最後に決めるのは、決まったとおりに動くコードと、人間です。
 
-**[ai-coding-agent-benchmark](https://github.com/matsubara457/ai-coding-agent-benchmark)**　同じAPIを、4言語で5回ずつAIに書かせた記録。（動画の着順は演出です）
+**便利に作って、ちゃんと壊して、しっかり守ります。** 使うのがエンジニアとは限らないので。
 
-<picture><img src="assets/benchmark.webp" width="100%" alt="4言語のロボットが競走し、Rubyが依存関係の壁につまずく" loading="lazy"></picture>
+<br>
 
-**[scrapling-vs-scrapy](https://github.com/matsubara457/scrapling-vs-scrapy)**　サイトの構造が変わっても追いかけられるかの比較と、両者の合体。
+## ここまで
 
-<picture><img src="assets/scrapling.webp" width="100%" alt="ページの配置が変わり、片方のクモだけが価格を追いかける" loading="lazy"></picture>
+プログラミングスクールから、Androidアプリの開発へ。USEN Fintechで決済アプリを作り、ナハトのIT企画推進部でAGチームの副部長を務めました。いまはナハトXで、広告領域のDXとシステム開発、企業のDX・AIコンサルに携わっています。
 
-**[claude-code-templates](https://github.com/matsubara457/claude-code-templates)**　Claude Code を新しいプロジェクトにすぐ導入するためのテンプレート集。
+よく使うのは TypeScript、Next.js、Hono、Cloudflare Workers、Cloud Run、Google Apps Script、そして Claude Code です。
 
-</details>
+<br>
+
+<picture><img src="assets/end.svg" width="100%" alt="趣味は、ポイ活とクレジットカード。それは、めんどくさくないらしい。"></picture>
+
+あなたの「めんどくさい」も、聞かせてください。
+
+[仕事の相談をする（ナハトX）](https://nahato-x.com/#contact)　[記事を読む（Qiita）](https://qiita.com/toarusyakaijin)
