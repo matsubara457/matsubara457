@@ -1,0 +1,12 @@
+{
+  "night": 1,
+  "fails": 0,
+  "total": 0,
+  "falls": 0,
+  "holder": null,
+  "since": null,
+  "today": {
+    "date": "",
+    "tries": {}
+  }
+}
