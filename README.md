@@ -4,25 +4,27 @@
 
 <br>
 
-<a href="https://qiita.com/toarusyakaijin/items/080a60887df4520f6356"><picture><source media="(prefers-color-scheme: light)" srcset="assets/meeting-light.svg"><img src="assets/meeting-dark.svg" width="100%" alt="会議が終わるたび、手作業が8つ、15分。Enterキーを、1回。"></picture></a>
+<a href="https://qiita.com/toarusyakaijin/items/017223fe0e731e2d642d"><picture><source media="(prefers-color-scheme: light)" srcset="assets/rpg-light.svg"><img src="assets/rpg-dark.svg" width="100%" alt="ブラウザの新規タブが、無機質すぎる。RPGの世界に、した。353いいね"></picture></a>
 
-<a href="https://qiita.com/toarusyakaijin/items/08191883db601b89b2c5"><picture><source media="(prefers-color-scheme: light)" srcset="assets/report-light.svg"><img src="assets/report-dark.svg" width="100%" alt="日報を4か所に書いて15分。1回書けば、2分。"></picture></a>
+<a href="https://qiita.com/toarusyakaijin/items/3ab5caa68a8a33f5ec73"><picture><source media="(prefers-color-scheme: light)" srcset="assets/llm-light.svg"><img src="assets/llm-dark.svg" width="100%" alt="無料のAIに、道具を100回使わせた。成功は87回。中身はカオス。99いいね"></picture></a>
 
-<a href="https://qiita.com/toarusyakaijin/items/84a8b189dee11a85de05"><picture><source media="(prefers-color-scheme: light)" srcset="assets/live-light.svg"><img src="assets/live-dark.svg" width="100%" alt="発表中、みんなが手元のスマホを見る。スマホごと、巻き込んだ。"></picture></a>
+<a href="https://qiita.com/toarusyakaijin/items/555e62fd07b996d1f49a"><picture><source media="(prefers-color-scheme: light)" srcset="assets/wrapped-light.svg"><img src="assets/wrapped-dark.svg" width="100%" alt="定例の発表中、みんなの目が死んでいる。スライドを捨てて、ライブにした。26いいね"></picture></a>
 
-<a href="https://qiita.com/toarusyakaijin/items/f509a5de2b1479e0d0e8"><picture><source media="(prefers-color-scheme: light)" srcset="assets/tab-light.svg"><img src="assets/tab-dark.svg" width="100%" alt="新規タブの設定を、いちいち直す。AIに任せたら、初手が「削除」。"></picture></a>
+<a href="https://qiita.com/toarusyakaijin/items/ac75b9c18feb073bfcb4"><picture><source media="(prefers-color-scheme: light)" srcset="assets/heal-light.svg"><img src="assets/heal-dark.svg" width="100%" alt="サイトが変わると、データが取れなくなる。5つ中4つ、自力で直った。25いいね"></picture></a>
 
-<sub>画像を押すと、それぞれの作り方（Qiita）が読めます。</sub>
+<sub>Qiitaでよく読まれている4本です。画像を押すと記事が開きます。（いいね数は2026年12月時点）</sub>
+
+地味なほうの「めんどくさい」も、だいたい片づけました。会議のあとの手作業15分は[Enterキー1回に](https://qiita.com/toarusyakaijin/items/080a60887df4520f6356)、4か所に書く日報は[15分から2分に](https://qiita.com/toarusyakaijin/items/08191883db601b89b2c5)、誰も読まないマニュアルは[アプリの中に](https://qiita.com/toarusyakaijin/items/fbac8eaa26e222f3d6c7)。
 
 <br>
 
 ## ただし、気になると止まらない
 
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/counts-light.svg"><img src="assets/counts-dark.svg" width="100%" alt="100回、ローカルLLMに道具を使わせた。13回は無視された。20回、4つの言語で同じアプリを書かせた。1回だけビルドでコケた。11回、自分で作ったサーバーを攻撃した。1回突破、騙されたのは人間。"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/counts-light.svg"><img src="assets/counts-dark.svg" width="100%" alt="400回、さっきの100回が気になって追試した。「必ず使え」と命じたら逆に下がった。20回、4つの言語で同じアプリを書かせた。1回だけビルドでコケた。11回、自分で作ったサーバーを攻撃した。1回突破、騙されたのは人間。"></picture>
 
-[100回の記録](https://qiita.com/toarusyakaijin/items/3ab5caa68a8a33f5ec73)　[20回の記録](https://qiita.com/toarusyakaijin/items/9bc6f25024baac8ab18b)（[コード](https://github.com/matsubara457/ai-coding-agent-benchmark)）　[11回の記録](https://qiita.com/toarusyakaijin/items/e77bf9120121d1a9dfa4)（[コード](https://github.com/matsubara457/cafe-aura-mcp)）
+[400回の記録](https://qiita.com/toarusyakaijin/items/c99404baab4010020815)　[20回の記録](https://qiita.com/toarusyakaijin/items/9bc6f25024baac8ab18b)（[コード](https://github.com/matsubara457/ai-coding-agent-benchmark)）　[11回の記録](https://qiita.com/toarusyakaijin/items/e77bf9120121d1a9dfa4)（[コード](https://github.com/matsubara457/cafe-aura-mcp)）
 
-記事に「認証は必須」と書いたあと、自分では検証していないことに気づいて、自分のサーバーを攻撃しました。「MCPはもういらない」と書いた直後には、もっと手前の前提を確かめていなかったと気づいて、100回測りました。だいたい、いつもこうです。
+記事に「認証は必須」と書いたあと、自分では検証していないことに気づいて、自分のサーバーを攻撃しました。「MCPはもういらない」と書いた直後には、もっと手前の前提を確かめていなかったと気づいて、100回測り、続けて400回測りました。だいたい、いつもこうです。
 
 <br>
 

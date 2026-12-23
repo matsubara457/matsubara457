@@ -64,50 +64,72 @@ def hero():
 def strip(th, name, small, big, alt, demo, sec=8):
     c = TH[th]; p = Pic(1280, 420, sec, c["bg"])
     p.add(f'<rect width="1280" height="4" fill="{c["ink"]}"/>' + t(0, 84, 38, small, c["sub"]))
-    for i, s in enumerate(big): p.add(t(0, 214 + i * 104, 88, s, c["ink"]))
+    for i, s in enumerate(big): p.add(t(0, 196 + i * 100, 84, s, c["ink"]))
     demo(p, c); p.save(f"{name}-{th}", alt)
 
 
-def key(p, c):   # 8つの手順が、Enterキー1つに
-    X = 790
-    for i in range(8):
-        o = p.an("opacity", [(0, 1), (3.6, 1), (3.9, 0), (7.4, 0), (7.8, 1)])
-        g = p.an("transform", [(0, "scaleX(0)"), (.3 + i * .36, "scaleX(0)"), (.55 + i * .36, "scaleX(1)")], f"transform-origin:{X + 50}px 0;")
-        y = 40 + i * 44
-        p.add(f'<g class="{o}"><rect x="{X}" y="{y}" width="28" height="28" fill="none" stroke="{c["sub"]}" stroke-width="4"/><rect x="{X + 50}" y="{y + 8}" width="{[330, 400, 250, 360, 300, 420, 280, 340][i]}" height="12" fill="{c["line"]}"/>'
-              f'<rect class="{g}" x="{X + 50}" y="{y + 8}" width="{[330, 400, 250, 360, 300, 420, 280, 340][i]}" height="12" fill="{c["sub"]}"/></g>')
-    o = p.an("opacity", [(0, 0), (3.8, 0), (4, 1), (7.3, 1), (7.5, 0)])
-    k = p.an("transform", [(0, "translateY(0)"), (5, "translateY(0)"), (5.12, "translateY(22px)"), (5.35, "translateY(22px)"), (5.5, "translateY(0)")])
-    p.add(f'<g class="{o}" opacity="0"><rect x="870" y="118" width="350" height="226" rx="22" fill="#a83e14"/><g class="{k}"><rect x="870" y="92" width="350" height="222" rx="22" fill="{OR}"/>{t(1045, 226, 68, "Enter", BK, "middle")}</g></g>')
+def likes(p, c, n): p.add(t(0, p.h - 34, 40, str(n), "#ff6b35" if c is TH["dark"] else "#c8430f") + t(len(str(n)) * 25 + 10, p.h - 36, 28, "いいね", c["sub"]))
 
 
-def four(p, c):  # 1枚が4か所へ
-    for i, (n, y) in enumerate(zip(("Vault", "GitHub", "Notion", "Slack"), (36, 132, 228, 324))):
-        f = p.an("fill", [(0, c["card"]), (2.2 + i * .12, c["card"]), (2.35 + i * .12, OR), (6.8, OR), (7.3, c["card"])])
-        p.add(f'<rect class="{f}" x="1040" y="{y}" width="240" height="76" fill="{c["card"]}"/>' + t(1160, y + 50, 34, n, c["ink"], "middle"))
-        s = "translate(0,0)"; e = f"translate(250px,{y + 38 - 218}px)"
-        m = p.an("transform", [(0, s), (1.2, s), (2.2 + i * .12, e), (6.9, e), (7, s)], "", "ease-in-out"); o = p.an("opacity", [(0, 1), (2.2 + i * .12, 1), (2.3 + i * .12, 0), (7.5, 0), (7.8, 1)])
-        p.add(f'<g class="{o}"><rect class="{m}" x="790" y="{218 - 15}" width="30" height="30" fill="{OR}"/></g>')
-    p.add(f'<rect x="740" y="138" width="130" height="160" fill="{c["bg"]}" stroke="{c["ink"]}" stroke-width="5"/>' + "".join(f'<rect x="764" y="{168 + i * 28}" width="{w}" height="9" fill="{c["sub"]}"/>' for i, w in enumerate((82, 60, 82, 44))))
+def rpg(th):     # 無機質な新規タブが、冒険の画面に変わる
+    c = TH[th]; p = Pic(1280, 620, 10, c["bg"])
+    p.add(f'<rect width="1280" height="4" fill="{c["ink"]}"/>' + t(0, 84, 38, "ブラウザの新規タブが、無機質すぎる。", c["sub"]) + t(0, 214, 88, "RPGの世界に、", c["ink"]) + t(0, 318, 88, "した。", c["ink"]))
+    X, Y, w, h = 660, 130, 620, 440
+    p.add(f'<rect x="{X}" y="{Y}" width="{w}" height="{h}" fill="{c["card"]}"/><rect x="{X + 130}" y="{Y + 190}" width="360" height="54" rx="27" fill="{c["line"]}"/>')
+    # 上から1段ずつ塗り替わる
+    for i in range(11):
+        o = p.an("opacity", [(0, 0), (1.4 + i * .07, 0), (1.41 + i * .07, 1), (9.3 + i * .03, 1), (9.31 + i * .03, 0)])
+        p.add(f'<rect class="{o}" x="{X}" y="{Y + i * 40}" width="{w}" height="40.5" fill="#000" opacity="0"/>')
+    o = p.an("opacity", [(0, 0), (2.3, 0), (2.31, 1), (9.2, 1), (9.21, 0)])
+    win = lambda x, y, ww, hh: f'<rect x="{x}" y="{y}" width="{ww}" height="{hh}" fill="#000" stroke="#fff" stroke-width="6" rx="8"/>'
+    g = win(X + 24, Y + 24, 276, 232) + "".join(t(X + 84, Y + 80 + i * 50, 31, m, WH) for i, m in enumerate(("ニュース", "カレンダー", "ブックマーク", "ひみつ")))
+    cur = p.an("transform", [(0, "translateY(0)"), (3.6, "translateY(0)"), (3.61, "translateY(50px)"), (4.4, "translateY(50px)"), (4.41, "translateY(100px)"), (5.2, "translateY(100px)"), (5.21, "translateY(150px)")])
+    g += f'<path class="{cur}" d="M{X + 48} {Y + 56}l20 12l-20 12z" fill="{OR}"/>' + win(X + 24, Y + 282, 572, 134)
+    for i, (m, y) in enumerate((("べんりな まどが あらわれた。", 336), ("まいあさ ひらくのが たのしみだ。", 386))):
+        n = len(m); k = p.an("width", [(0, "0px"), (3 + i * 1.6, "0px"), (4.4 + i * 1.6, "540px")], "", f"steps({n})")
+        p.add(f'<defs><clipPath id="c{i}"><rect class="{k}" x="{X + 48}" y="{Y + y - 40}" width="540" height="60"/></clipPath></defs>'); g += f'<g clip-path="url(#c{i})">{t(X + 50, Y + y, 31, m, WH)}</g>'
+    # 自作のドット絵4人が足踏み
+    SP = ["..XX..", ".XXXX.", ".XOXO.", ".XXXX.", "XXXXXX", ".XXXX.", ".X..X."]; S2 = SP[:6] + ["..XX.."]
+    for j, col in enumerate((OR, "#ffd166", "#5fc9c0", "#d9dde2")):
+        for f, sp in enumerate((SP, S2)):
+            q = p.an("opacity", [(z * .5, v) for z in range(20) for v in [1 if (z + j) % 2 == f else 0]], "", "steps(1)")
+            g += f'<g class="{q}">' + "".join(f'<rect x="{X + 322 + j * 71 + a * 9}" y="{Y + 160 + r_ * 11}" width="9.4" height="11.4" fill="{col if ch == "X" else "#000"}"/>' for r_, row in enumerate(sp) for a, ch in enumerate(row) if ch != ".") + "</g>"
+    p.add(f'<g class="{o}" opacity="0">{g}</g>'); likes(p, c, 353)
+    p.save(f"rpg-{th}", "無機質なブラウザの新規タブを、RPG風の画面に改造した。353いいね")
 
 
-def nico(p, c):  # 発表の画面を、コメントが横切る
-    p.add(f'<svg x="760" y="36" width="520" height="300" viewBox="0 0 520 300"><rect width="520" height="300" fill="{c["card"]}"/>' + "".join(f'<rect x="{70 + i * 70}" y="{230 - h}" width="42" height="{h}" fill="{c["line"]}"/>' for i, h in enumerate((50, 74, 92, 120, 150, 176))))
-    for i, (s, y, z, a, d) in enumerate((("8888888888", 60, 40, 0, 4.2), ("おおお", 120, 48, 1, 3.4), ("ｗｗｗｗｗ", 180, 40, 1.8, 3.8), ("8888", 246, 52, 2.6, 3.6), ("天才か", 90, 46, 3.6, 3.2), ("888888888888", 214, 38, 4, 3.8))):
-        m = p.an("transform", [(0, "translateX(530px)"), (a, "translateX(530px)"), (a + d, "translateX(-420px)")])
-        p.add(f'<g class="{m}">{t(0, y, z, s, OR if i % 2 == 0 else c["ink"])}</g>')
-    p.add("</svg>")
-    for i in range(6): p.add(f'<rect x="{772 + i * 86}" y="356" width="40" height="60" rx="6" fill="{c["ink"]}"/><rect x="{777 + i * 86}" y="363" width="30" height="42" fill="{OR}"/>')
+def dots(p, c):  # 100回のうち13回は、道具を使わなかった
+    miss = {2, 3, 5, 6, 9, 11, 14, 19, 27, 38, 52, 71, 90}
+    for i in range(100):
+        a = .4 + i * .04; k = p.an("opacity", [(0, .12), (a, .12), (a + .05, 1), (7.7, 1), (8, .12)])
+        p.add(f'<rect class="{k}" x="{846 + i % 10 * 44}" y="{26 + i // 10 * 38}" width="32" height="28" fill="{OR if i in miss else c["ink"]}"/>')
+    likes(p, c, 99)
 
 
-def tab(p, c):   # AIの初手は remove。でも画面には触らせない
-    for i, (x, y, w, h) in enumerate(((760, 36, 250, 160), (1030, 36, 250, 76), (1030, 132, 250, 130), (760, 216, 250, 180), (1030, 282, 250, 114))):
-        if i == 2:
-            k = p.an("transform", [(0, "rotate(0)"), (2, "rotate(0)"), *[(2.1 + j * .1, f"rotate({2.2 if j % 2 else -2.2}deg)") for j in range(12)], (3.4, "rotate(0)")], "transform-origin:1155px 197px;")
-            f = p.an("fill", [(0, c["card"]), (1.9, c["card"]), (2, OR), (6.6, OR), (7, c["card"])]); o = p.an("opacity", [(0, 0), (1.9, 0), (2, 1), (6.6, 1), (7, 0)])
-            p.add(f'<g class="{k}"><rect class="{f}" x="{x}" y="{y}" width="{w}" height="{h}" fill="{c["card"]}"/><g class="{o}">{t(1155, 212, 46, "remove", BK, "middle")}</g></g>')
-        else:
-            p.add(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="{c["card"]}"/><rect x="{x + 22}" y="{y + 24}" width="{w * .5:.0f}" height="12" fill="{c["line"]}"/><rect x="{x + 22}" y="{y + 48}" width="{w * .32:.0f}" height="12" fill="{c["line"]}"/>')
+def party(p, c): # 発表がライブになる
+    import random; R = random.Random(5)
+    p.add(f'<svg x="840" y="36" width="440" height="348" viewBox="0 0 440 348"><rect width="440" height="348" fill="{OR}"/>')
+    for i in range(9):
+        k = p.an("transform", [(z * .25, f"scaleY({R.uniform(.2, 1):.2f})") for z in range(32)], f"transform-origin:0 348px;")
+        p.add(f'<rect class="{k}" x="{24 + i * 45}" y="150" width="32" height="198" fill="{BK}"/>')
+    for i in range(34):
+        x, d, r = R.randint(0, 430), R.uniform(0, 4), R.randint(200, 700)
+        k = p.an("transform", [(0, "translateY(-40px) rotate(0)"), (d, "translateY(-40px) rotate(0)"), (d + 3.6, f"translateY(390px) rotate({r}deg)")], f"transform-origin:{x + 8}px 8px;")
+        p.add(f'<rect class="{k}" x="{x}" y="0" width="{R.choice((12, 16, 20))}" height="12" fill="{R.choice((WH, WH, "#ffe08a", BK))}"/>')
+    p.add("</svg>"); likes(p, c, 26)
+
+
+def heal(p, c):  # 配置が変わる。5つのうち4つは見つけ直す
+    A = [(850, 40, 190, 130), (1060, 40, 220, 58), (1060, 112, 220, 58), (850, 186, 430, 70), (850, 272, 200, 110)]
+    B = [(1090, 40, 190, 130), (850, 40, 220, 58), (850, 272, 220, 58), (850, 112, 220, 144), (1090, 186, 190, 196)]
+    for i, (a, b) in enumerate(zip(A, B)):
+        st = [(0, a), (2, a), (2.7, b), (7.3, b), (7.9, a)]
+        kt = p.an("transform", [(z, f"translate({v[0]}px,{v[1]}px)") for z, v in st], "", "ease-in-out")
+        kw = p.an("width", [(z, f"{v[2]}px") for z, v in st], "", "ease-in-out"); kh = p.an("height", [(z, f"{v[3]}px") for z, v in st], "", "ease-in-out")
+        f = p.an("fill", [(0, OR), (2, OR), (2.1, c["card"])] + ([] if i == 4 else [(3.6 + i * .5, c["card"]), (3.7 + i * .5, OR)]) + [(7.3, c["card"] if i == 4 else OR), (7.8, OR)])
+        p.css += f".r{i}{{animation:{kw} {p.sec}s ease-in-out infinite,{kh} {p.sec}s ease-in-out infinite,{f} {p.sec}s linear infinite}}"
+        p.add(f'<g class="{kt}"><rect class="r{i}" width="{a[2]}" height="{a[3]}" fill="{OR}"/></g>')
+    likes(p, c, 25)
 
 
 # ---- 試した回数を、1回1つの点で全部描く
@@ -122,13 +144,13 @@ def counts(th):
             o += f'<rect class="{k}" x="{X:.1f}" y="{Y:.1f}" width="{r:.1f}" height="{r:.1f}" fill="{OR if hit else c["ink"]}"/>'
         return o
     p.add(f'<rect width="1280" height="4" fill="{c["ink"]}"/>')
-    R = [(100, "ローカルLLMに、道具を使わせた。", "13回は、無視された。", 25, 100, 25, set((2, 3, 5, 6, 9, 11, 14, 19, 27, 38, 52, 71, 90)), .3, .025),
+    R = [(400, "さっきの100回が気になって、追試した。", "「必ず使え」と命じたら、逆に下がった。", 25, 100, 80, set(), .3, .007),
          (20, "4つの言語で、同じアプリを書かせた。", "1回だけ、ビルドでコケた。", 48, 340, 20, {15}, 3.2, .08),
          (11, "自分で作ったサーバーを、攻撃した。", "1回、突破。騙されたのは人間。", 48, 580, 11, {10}, 5.4, .16)]
     for n, a, b, s, y, cols, miss, d0, step in R:
         p.add(t(0, y + 62, 120, str(n), c["ink"]) + t(20 + len(str(n)) * 72, y + 62, 46, "回", c["ink"]) + t(330, y - 0, 42, a, c["ink"]) + t(330, y + 54, 42, b, OR if th == "dark" else "#c8430f"))
-    p.add(grid(0, 200, 100, 50, 25.6, R[0][6], .3, .025) + grid(0, 440, 20, 20, 48, {15}, 3.2, .08) + grid(0, 680, 11, 11, 48, {10}, 5.2, .18))
-    p.save(f"counts-{th}", "100回、20回、11回。試した回数を1回1つの点で描いた図。オレンジは失敗や突破")
+    p.add(grid(0, 190, 400, 80, 16.05, set(), .3, .007) + grid(0, 440, 20, 20, 48, {15}, 3.2, .08) + grid(0, 680, 11, 11, 48, {10}, 5.2, .18))
+    p.save(f"counts-{th}", "400回、20回、11回。試した回数を1回1つの点で描いた図。オレンジは失敗や突破")
 
 
 def end():
@@ -142,7 +164,7 @@ def end():
 hero(); end()
 for th in TH:
     counts(th)
-    strip(th, "meeting", "会議が終わるたび、手作業が8つ。15分。", ["Enterキーを、", "1回。"], "会議後の8つの手作業、15分を、Enterキー1回にした", key)
-    strip(th, "report", "日報を、4か所に書く。15分。", ["1回書けば、", "2分。"], "日報を4か所に書く15分を、2分にした", four)
-    strip(th, "live", "発表中、みんなが手元のスマホを見る。", ["スマホごと、", "巻き込んだ。"], "発表中に見られてしまうスマホに、スライドとコメントを流した", nico)
-    strip(th, "tab", "新規タブの設定を、いちいち直す。", ["AIに任せたら、", "初手が「削除」。"], "毎晩1手だけ画面を直すAIを作ったら、最初の提案が削除だった", tab)
+    rpg(th)
+    strip(th, "llm", "無料のAIに、道具を100回使わせた。", ["成功は、87回。", "中身はカオス。"], "無料のローカルAIに道具を100回使わせた。成功は87回、中身はカオス。99いいね", dots)
+    strip(th, "wrapped", "定例の発表中、みんなの目が死んでいる。", ["スライドを捨てて、", "ライブにした。"], "月次定例のスライドをやめて、音楽と紙吹雪のライブにした。26いいね", party)
+    strip(th, "heal", "サイトが変わると、データが取れなくなる。", ["5つ中4つ、", "自力で直った。"], "サイトの構造を変えても、5要素中4要素を自動で見つけ直した。25いいね", heal)
